@@ -1,9 +1,7 @@
 <?php
+
 require_once "Car.php";
 
-$car = new Car("Green", "Toyota", 2023, "Hybrid");
-foreach ($car->propulsionSystems as $motor) {
-    if ($motor instanceof ElectricMotor) {
-        echo $motor->work();
-    }
-}
+$car = new Car("Red", "Audi", 2020, "Hybrid");
+
+echo $car->propulsionSystems[1]->work();
