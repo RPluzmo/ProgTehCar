@@ -2,6 +2,6 @@
 
 require_once "Car.php";
 
-$car = new Car("Red", "Audi", 2020, "Hybrid");
+$car = new Car("Spainis", "Audi", 1992, "Hybrid");
 
-echo $car->propulsionSystems[1]->work();
+echo $car->propulsionSystems[0]->work();
